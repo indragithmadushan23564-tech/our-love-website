@@ -729,18 +729,54 @@ body.dark .data-item{
 <section>
   <h2 class="section-title">💌 Love Notes</h2>
 
-  <div class="card-grid">
+  <div style="text-align:center;">
+    <button
+      class="btn small"
+      id="addLoveNoteBtn"
+      type="button">
+      ➕ Add Love Note
+    </button>
+  </div>
 
-    <div class="card">
-      <h3>Love Note ❤️</h3>
-      <p>I love you ❤️</p>
+  <div
+    id="loveNoteForm"
+    class="hidden"
+    style="max-width:600px;margin:20px auto;">
+
+    <input
+      id="loveNoteTitle"
+      type="text"
+      placeholder="Note title ❤️">
+
+    <textarea
+      id="loveNoteText"
+      placeholder="Write your love note... 💕"
+      rows="4"
+      style="width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:16px;"></textarea>
+
+    <button
+      class="btn small"
+      id="saveLoveNoteBtn"
+      type="button">
+      💾 Save
+    </button>
+
+    <button
+      class="btn secondary small"
+      id="cancelLoveNoteBtn"
+      type="button">
+      ❌ Cancel
+    </button>
+
+    <p id="loveNoteStatus" style="margin-top:10px;"></p>
+  </div>
+
+  <div
+    class="card-grid"
+    id="publicLoveNotes">
+    <div class="loading">
+      Login to view love notes... ❤️
     </div>
-
-    <div class="card">
-      <h3>Another Note 💕</h3>
-      <p>You are special to me.</p>
-    </div>
-
   </div>
 </section>
 
@@ -1063,7 +1099,7 @@ body.dark .data-item{
   </div>
 </div>
 
-    <div class="card">
+    <div class="card">6 of
 
   <h3>🎂 Birthdays</h3>
 
